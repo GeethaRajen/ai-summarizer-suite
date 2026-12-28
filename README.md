@@ -58,4 +58,4 @@ Once started, open the local URL shown in your terminal (typically http://127.0.
 
 • OpenAI-Compatible Wrapper: Uses the standard OpenAI Python SDK pointed at Groq's base URL (https://api.groq.com/openai/v1) via shared.llm_client.get_groq_client(), allowing seamless model or provider swaps without altering application logic.
 • Structured Outputs with Pydantic: Enforces a strict SummaryResult schema (ConfigDict(extra="forbid")) via client.beta.chat.completions.parse() to guarantee predictable, type-safe responses.
-• Noise Filtering: Automatically strips non-content HTML elements (<script>, <style>, <nav>, <header>, <footer>, <aside>) prior to LLM inference to reduce token usage and improve summary quality.
+• Noise Filtering: Automatically strips non-content HTML elements (`<script>`,` <style>`, `<nav>`, `<header>`, `<footer>`, `<aside>`) prior to LLM inference to reduce token usage and improve summary quality.
