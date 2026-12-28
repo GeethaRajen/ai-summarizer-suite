@@ -1,8 +1,8 @@
-LLM Content Toolkit
+AI Summarizer suite
 
 A modular Python suite built with Gradio, BeautifulSoup4, and Pydantic that scrapes content from web URLs or local HTML/text files and generates concise markdown summaries—with optional actionable takeaways—using Groq (openai/gpt-oss-20b).
 
-llm-content-toolkit/
+ai-summarizer-suite/
 ├── pyproject.toml              # Project dependencies managed by uv
 ├── .env                        # API keys (excluded from version control)
 ├── shared/                     # Namespace package for reusable utilities
@@ -30,7 +30,7 @@ Prerequisites
 Setup & Installation
 
 1. Navigate to the project root:bash
-cd llm-content-toolkit
+cd ai-summarizer-suite
 Use code with caution.
 2. Install dependencies using uv:bash
 uv add gradio pydantic beautifulsoup4 requests openai python-dotenv
